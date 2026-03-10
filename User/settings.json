@@ -1,0 +1,41 @@
+{
+    "mcpServers": {},
+    "git.autofetch": true,
+    "redhat.telemetry.enabled": false,
+//Content I have added for smooth VSCode Functioning - Rishab PES1UG19CS385 : START
+//Feature - 1: Exclude certain directories from VSCode's file watcher to improve performance and reduce unnecessary resource usage. This is particularly useful for large projects with many files, such as those with extensive node_modules or build directories.
+    "files.watcherExclude": {
+  "**/.git/objects/**": true,
+  "**/.git/subtree-cache/**": true,
+  //Mentioning it this way for node modules, in order to include package.json in the search results, which is important for developers to quickly access and manage their dependencies. By excluding the contents of node_modules while still allowing package.json to be searchable, we can optimize performance without sacrificing essential functionality for developers working with JavaScript or TypeScript projects.
+  "**/node_modules/*/**": true,
+  "**/dist/**": true,
+  "**/build/**": true,
+    "**/.next/**": true,
+  "**/out/**": true
+    },
+  //Feature - 2: Disable automatic refreshing of Git changes in the Source Control view to prevent performance issues in large repositories. This allows developers to manually refresh when needed, improving overall responsiveness of the editor.
+  // "git.autorefresh": false,
+  //Feature - 3: Disable the "Preview" mode for editors, which allows opening files in a temporary tab that gets reused when opening other files. This helps reduce clutter in the editor and improves navigation efficiency, especially when working with multiple files simultaneously.
+  "workbench.editor.enablePreview": false,
+  //Feature - 4: Exclude specific directories from search results to speed up search operations and avoid irrelevant results. This is particularly beneficial for directories that contain generated files or dependencies, such as node_modules, dist, and build.
+  "search.exclude": { "**/node_modules": true, "**/dist": true, "**/build": true },
+    //Feature - 5: Disable the minimap feature in VSCode, which provides a small overview of the code on the side of the editor. While it can be useful for navigation, it can also consume additional resources and may not be necessary for all developers, especially those working on smaller screens or with simpler codebases.
+  "editor.minimap.enabled": false,
+    //Feature - 6: Disable smooth scrolling in the editor to improve performance and reduce potential lag when navigating through large files. This can enhance the overall responsiveness of the editor, especially for developers who prefer a more immediate scrolling experience.
+  "editor.smoothScrolling": false,
+    //Feature - 7: Disable telemetry in VSCode to prevent the collection of usage data and improve privacy. This can help reduce unnecessary network requests and enhance the overall performance of the editor, especially for developers who prefer to keep their data private.
+  "telemetry.telemetryLevel": "off",
+  //Feature - 8: Disable extension recommendations in VSCode to prevent the editor from suggesting extensions based on the current workspace or file type. This can help reduce distractions and improve focus, especially for developers who prefer to manage their extensions manually.
+  "extensions.ignoreRecommendations": true,
+    //Feature - 9: Increase the maximum memory allocated for handling large files in VSCode to prevent performance issues when working with particularly large files. This can help improve the responsiveness of the editor and prevent crashes when opening or editing large files.
+  "files.maxMemoryForLargeFilesMB": 4096,
+    //Feature - 10: Disable GPU acceleration in the integrated terminal to improve performance and reduce potential issues with rendering, especially on systems with limited graphics capabilities. This can help enhance the overall responsiveness of the terminal and prevent crashes or freezes when using it for extended periods.
+  "terminal.integrated.gpuAcceleration": "off",
+  "js/ts.tsserver.maxMemory": 4096,
+    //Feature - 11: Disable code lens in VSCode, which provides inline annotations and actions for code elements such as references, implementations, and test status. While it can be useful for navigation and code understanding, it can also consume additional resources and may not be necessary for all developers, especially those working on larger codebases or with simpler projects.
+  "editor.codeLens": false,
+
+//Content I have added for smooth VSCode Functioning - Rishab PES1UG19CS385 : END
+    
+}
